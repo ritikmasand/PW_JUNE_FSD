@@ -75,3 +75,9 @@ Database -> server1 --> server2 --> server3
 
 ### Disk and Memory
 - MongoDB uses a combination of disk and memory to store data. Frequently accessed data is kept in memory for faster access, while less frequently accessed data is stored on disk.
+
+## Crud Operations
+- Create: Insert new documents into a collection. (adding new data)
+- Read: Retrieve documents from a collection based on specified criteria. (fetching data)
+- Update: Modify existing documents in a collection. (updating data)    
+- Delete: Remove documents from a collection. (deleting data)
